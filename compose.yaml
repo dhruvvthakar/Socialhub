@@ -1,0 +1,15 @@
+services:
+  web:
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    volumes: [relay:/data]
+    ports: ["127.0.0.1:4173:4173"]
+  worker:
+    build: .
+    env_file: .env
+    command: ["node","worker.js"]
+    restart: unless-stopped
+    volumes: [relay:/data]
+volumes:
+  relay:

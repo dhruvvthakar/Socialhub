@@ -1,0 +1,17 @@
+node_modules
+data
+.env
+*.log
+.git
+.env.*
+!.env.example
+*.zip
+*.db*
+*.sqlite*
+*.pem
+*.key
+.DS_Store
+.netlify/
+public/app.js
+public/app.css
+public/*.woff2
